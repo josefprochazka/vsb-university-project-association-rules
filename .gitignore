@@ -1,0 +1,6 @@
+# Java gitignore 
+/bin/ 
+/out/ 
+*.class 
+*.iml 
+.idea/ 
